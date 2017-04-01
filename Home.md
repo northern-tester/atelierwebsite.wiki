@@ -1,5 +1,14 @@
 Welcome to the atelierwebsite wiki! It contains various bits and bats around developing this site:
 
+### Deployment
+
+This is currently running on a Digi Ocean instance
+
+* Ask me for login details
+* Pull the latest from here
+* npm install for new modules
+* npm start
+
 ### Nav Header Mixin
 
 * Mixin added for nav header
